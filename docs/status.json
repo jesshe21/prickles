@@ -1,7 +1,7 @@
 {
   "state": "error",
   "state_since": "2026-11-24T06:19:45Z",
-  "last_checked": "2026-11-30T03:47:28Z",
+  "last_checked": "2026-11-30T14:34:27Z",
   "sources": {
     "anthropic": {
       "status": "minor",
