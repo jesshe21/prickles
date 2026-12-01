@@ -1,19 +1,12 @@
 {
-  "state": "error",
-  "state_since": "2026-11-24T06:19:45Z",
-  "last_checked": "2026-11-30T14:34:27Z",
+  "state": "good",
+  "state_since": "2026-12-01T04:58:08Z",
+  "last_checked": "2026-12-01T04:58:08Z",
   "sources": {
     "anthropic": {
-      "status": "minor",
-      "indicator": "minor",
-      "active_incident": {
-        "id": "3vbyqgnswwxq",
-        "name": "Claude for Microsoft 365 add-in missing for some users",
-        "url": "https://stspg.io/ffdq2qfv8frk",
-        "components_degraded": [
-          "claude.ai"
-        ]
-      }
+      "status": "operational",
+      "indicator": "none",
+      "active_incident": null
     }
   },
   "schema_version": 1
