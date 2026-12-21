@@ -1,9 +1,15 @@
 {
   "entries": [
     {
+      "state": "good",
+      "from": "2026-12-21T22:52:33Z",
+      "to": null,
+      "reason": "operational"
+    },
+    {
       "state": "error",
       "from": "2026-12-19T20:36:44Z",
-      "to": null,
+      "to": "2026-12-21T22:52:33Z",
       "reason": "component_degraded"
     },
     {
@@ -53,12 +59,6 @@
       "from": "2026-10-28T19:40:52Z",
       "to": "2026-10-28T23:32:48Z",
       "reason": "component_degraded"
-    },
-    {
-      "state": "good",
-      "from": "2026-10-22T10:30:31Z",
-      "to": "2026-10-28T19:40:52Z",
-      "reason": "operational"
     }
   ],
   "schema_version": 1

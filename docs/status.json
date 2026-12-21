@@ -1,19 +1,12 @@
 {
-  "state": "error",
-  "state_since": "2026-12-19T20:36:44Z",
-  "last_checked": "2026-12-21T15:58:52Z",
+  "state": "good",
+  "state_since": "2026-12-21T22:52:33Z",
+  "last_checked": "2026-12-21T22:52:33Z",
   "sources": {
     "anthropic": {
-      "status": "minor",
-      "indicator": "minor",
-      "active_incident": {
-        "id": "km1ylh66ddcx",
-        "name": "Some users unable to sign in with Apple on the Claude iOS app",
-        "url": "https://stspg.io/l42xrw8rf59h",
-        "components_degraded": [
-          "claude.ai"
-        ]
-      }
+      "status": "operational",
+      "indicator": "none",
+      "active_incident": null
     }
   },
   "schema_version": 1
