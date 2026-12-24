@@ -1,7 +1,7 @@
 {
   "state": "good",
   "state_since": "2026-12-21T22:52:33Z",
-  "last_checked": "2026-12-24T07:53:31Z",
+  "last_checked": "2026-12-24T15:13:12Z",
   "sources": {
     "anthropic": {
       "status": "operational",
