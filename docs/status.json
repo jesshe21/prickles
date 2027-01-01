@@ -1,19 +1,12 @@
 {
-  "state": "error",
-  "state_since": "2026-12-31T18:53:40Z",
-  "last_checked": "2026-12-31T23:56:19Z",
+  "state": "good",
+  "state_since": "2027-01-01T05:17:02Z",
+  "last_checked": "2027-01-01T05:17:02Z",
   "sources": {
     "anthropic": {
-      "status": "minor",
-      "indicator": "minor",
-      "active_incident": {
-        "id": "69zc2j27fhhf",
-        "name": "Some purchases in the Claude iOS app failed or were delayed",
-        "url": "https://stspg.io/zl2sv0ql20c3",
-        "components_degraded": [
-          "claude.ai"
-        ]
-      }
+      "status": "operational",
+      "indicator": "none",
+      "active_incident": null
     }
   },
   "schema_version": 1
